@@ -1,0 +1,11 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1778867289100,2498,GET /posts/1 - Extract ID,200,OK,Thread Group 1-5,text,true,,1514,140,9,9,https://jsonplaceholder.typicode.com/posts/1,2494,0,2362
+1778867290111,1487,GET /posts/1 - Extract ID,200,OK,Thread Group 1-7,text,true,,1514,140,9,9,https://jsonplaceholder.typicode.com/posts/1,1478,0,1351
+1778867290599,999,GET /posts/1 - Extract ID,200,OK,Thread Group 1-8,text,true,,1514,140,9,9,https://jsonplaceholder.typicode.com/posts/1,998,0,865
+1778867288168,3430,GET /posts/1 - Extract ID,200,OK,Thread Group 1-3,text,true,,1514,140,9,9,https://jsonplaceholder.typicode.com/posts/1,3429,0,3297
+1778867287730,3868,GET /posts/1 - Extract ID,200,OK,Thread Group 1-2,text,true,,1514,140,9,9,https://jsonplaceholder.typicode.com/posts/1,3859,0,3731
+1778867287720,3877,GET /posts/1 - Extract ID,200,OK,Thread Group 1-1,text,true,,1514,140,9,9,https://jsonplaceholder.typicode.com/posts/1,3867,0,3741
+1778867288616,2982,GET /posts/1 - Extract ID,200,OK,Thread Group 1-4,text,true,,1514,140,9,9,https://jsonplaceholder.typicode.com/posts/1,2981,0,2844
+1778867291314,377,GET /posts/1 - Extract ID,200,OK,Thread Group 1-9,text,true,,1514,140,3,3,https://jsonplaceholder.typicode.com/posts/1,377,0,282
+1778867289614,2219,GET /posts/1 - Extract ID,200,OK,Thread Group 1-6,text,true,,1515,140,2,2,https://jsonplaceholder.typicode.com/posts/1,2218,0,1959
+1778867291640,382,GET /posts/1 - Extract ID,200,OK,Thread Group 1-10,text,true,,1514,140,1,1,https://jsonplaceholder.typicode.com/posts/1,381,0,282

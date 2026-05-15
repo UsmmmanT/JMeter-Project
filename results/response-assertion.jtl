@@ -1,0 +1,11 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1778867319817,3117,GET /posts/1,200,OK,10 Users - Response Assertion 1-1,text,true,,1514,140,7,7,https://jsonplaceholder.typicode.com/posts/1,3106,0,2787
+1778867321636,1359,GET /posts/1,200,OK,10 Users - Response Assertion 1-5,text,true,,1514,140,6,6,https://jsonplaceholder.typicode.com/posts/1,1359,0,1256
+1778867321136,1924,GET /posts/1,200,OK,10 Users - Response Assertion 1-4,text,true,,1514,140,5,5,https://jsonplaceholder.typicode.com/posts/1,1924,0,1760
+1778867322646,761,GET /posts/1,200,OK,10 Users - Response Assertion 1-7,text,true,,1515,140,5,5,https://jsonplaceholder.typicode.com/posts/1,761,0,561
+1778867322136,1488,GET /posts/1,200,OK,10 Users - Response Assertion 1-6,text,true,,1514,140,4,4,https://jsonplaceholder.typicode.com/posts/1,1488,0,1366
+1778867323637,711,GET /posts/1,200,OK,10 Users - Response Assertion 1-9,text,true,,1514,140,5,5,https://jsonplaceholder.typicode.com/posts/1,711,0,600
+1778867324139,432,GET /posts/1,200,OK,10 Users - Response Assertion 1-10,text,true,,1514,140,4,4,https://jsonplaceholder.typicode.com/posts/1,432,0,323
+1778867323135,1437,GET /posts/1,200,OK,10 Users - Response Assertion 1-8,text,true,,1514,140,4,4,https://jsonplaceholder.typicode.com/posts/1,1436,0,1327
+1778867320638,5452,GET /posts/1,200,OK,10 Users - Response Assertion 1-3,text,true,,1515,140,2,2,https://jsonplaceholder.typicode.com/posts/1,5452,0,5286
+1778867320143,6727,GET /posts/1,200,OK,10 Users - Response Assertion 1-2,text,true,,1514,140,1,1,https://jsonplaceholder.typicode.com/posts/1,6726,0,6572

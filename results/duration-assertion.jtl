@@ -1,0 +1,11 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1778867261602,1975,GET/comments,200,OK,10 Users - Duration Assertion 1-5,text,true,,158976,141,8,8,https://jsonplaceholder.typicode.com/comments,1588,0,1324
+1778867260594,3052,GET/comments,200,OK,10 Users - Duration Assertion 1-3,text,true,,158976,141,8,8,https://jsonplaceholder.typicode.com/comments,2596,0,2333
+1778867262100,1546,GET/comments,200,OK,10 Users - Duration Assertion 1-6,text,true,,158976,141,8,8,https://jsonplaceholder.typicode.com/comments,1090,0,822
+1778867261095,2572,GET/comments,200,OK,10 Users - Duration Assertion 1-4,text,true,,158976,141,6,6,https://jsonplaceholder.typicode.com/comments,2096,0,1830
+1778867262602,2156,GET/comments,200,OK,10 Users - Duration Assertion 1-7,text,true,,158977,141,6,6,https://jsonplaceholder.typicode.com/comments,1353,0,1064
+1778867263102,2542,GET/comments,200,OK,10 Users - Duration Assertion 1-8,text,true,,158984,141,5,5,https://jsonplaceholder.typicode.com/comments,1501,0,852
+1778867263599,6412,GET/comments,200,OK,10 Users - Duration Assertion 1-9,text,false,"The operation lasted too long: It took 6,412 milliseconds, but should not have lasted longer than 5,000 milliseconds.",158976,141,4,4,https://jsonplaceholder.typicode.com/comments,1843,0,1191
+1778867260089,10307,GET/comments,200,OK,10 Users - Duration Assertion 1-2,text,false,"The operation lasted too long: It took 10,307 milliseconds, but should not have lasted longer than 5,000 milliseconds.",158976,141,3,3,https://jsonplaceholder.typicode.com/comments,3443,0,3110
+1778867259805,11504,GET/comments,200,OK,10 Users - Duration Assertion 1-1,text,false,"The operation lasted too long: It took 11,504 milliseconds, but should not have lasted longer than 5,000 milliseconds.",158976,141,2,2,https://jsonplaceholder.typicode.com/comments,3728,0,3393
+1778867264099,14132,GET/comments,200,OK,10 Users - Duration Assertion 1-10,text,false,"The operation lasted too long: It took 14,132 milliseconds, but should not have lasted longer than 5,000 milliseconds.",158976,141,1,1,https://jsonplaceholder.typicode.com/comments,13992,0,1544

@@ -1,0 +1,11 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1778867335801,2298,GET /users,200,OK,10 Users - Random Timer 1-4,text,true,,6872,138,10,10,https://jsonplaceholder.typicode.com/users,2285,0,1780
+1778867336621,1478,GET /users,200,OK,10 Users - Random Timer 1-3,text,true,,6871,138,10,10,https://jsonplaceholder.typicode.com/users,1465,0,1208
+1778867336101,1998,GET /users,200,OK,10 Users - Random Timer 1-2,text,true,,6871,138,10,10,https://jsonplaceholder.typicode.com/users,1985,0,1727
+1778867336034,2228,GET /users,200,OK,10 Users - Random Timer 1-1,text,true,,6871,138,7,7,https://jsonplaceholder.typicode.com/users,2226,0,1794
+1778867336544,2866,GET /users,200,OK,10 Users - Random Timer 1-5,text,true,,6872,138,6,6,https://jsonplaceholder.typicode.com/users,2658,0,2146
+1778867337985,4380,GET /users,200,OK,10 Users - Random Timer 1-6,text,true,,6871,138,5,5,https://jsonplaceholder.typicode.com/users,4030,0,1964
+1778867339095,3271,GET /users,200,OK,10 Users - Random Timer 1-9,text,true,,6871,138,5,5,https://jsonplaceholder.typicode.com/users,3270,0,3158
+1778867339728,2639,GET /users,200,OK,10 Users - Random Timer 1-10,text,true,,6872,138,4,4,https://jsonplaceholder.typicode.com/users,2637,0,2501
+1778867338321,4196,GET /users,200,OK,10 Users - Random Timer 1-7,text,true,,6871,138,2,2,https://jsonplaceholder.typicode.com/users,4196,0,4087
+1778867338774,3834,GET /users,200,OK,10 Users - Random Timer 1-8,text,true,,6871,138,1,1,https://jsonplaceholder.typicode.com/users,3593,0,1308
